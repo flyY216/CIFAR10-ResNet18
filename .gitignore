@@ -1,0 +1,27 @@
+# 数据集（本地保留，不上传）
+cifar-10/
+
+# 文档文件
+*.docx
+*.doc
+
+# 模型文件
+*.pth
+*.pt
+
+# 输出文件
+submission.csv
+training_history.png
+
+# Python缓存
+__pycache__/
+*.pyc
+
+# 压缩包
+*.7z
+*.zip
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
